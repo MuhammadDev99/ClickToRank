@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                  // Use a modern target
+    "module": "NodeNext",               // The key change for modern Node.js
+    "moduleResolution": "NodeNext",     // Also key for modern Node.js
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
