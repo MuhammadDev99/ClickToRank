@@ -18,7 +18,7 @@ interface ClicksUpdateRequest {
 const LOCAL_HOST_KEY_NAME = "PlayerName"
 const API_BASE_URL = "http://localhost:3001"
 const MAX_NAME_LENGTH = 30
-const TURNSTILE_SITE_KEY = "0x4AAAAAAB_fuADsmSvfWPGC"
+const TURNSTILE_SITE_KEY = "0x4AAAAAAB_iSYEwPdWAoPW_"
 
 const players = signal<ClickPlayer[]>([])
 async function UpdatePlayers() {
